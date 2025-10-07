@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Allestates LLC</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      font-family: Arial, sans-serif;
+      font-size: 20px;
+      scroll-behavior: smooth;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(0,0,0,0.7);
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      height: 100vh;
+      padding: 100px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* HERO (главный экран) */
+    .hero {
+      position: relative;
+      background: url('https://plus.unsplash.com/premium_photo-1661443273363-62cf1a4c2321?q=80&w=2060&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6); /* затемнение */
+      z-index: 1;
+    }
+
+    .hero h1,
+    .hero p {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.5em;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 2.2em;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    .about img,
+    .services img {
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+    .services,
+    .advantages,
+    .process {
+      background-color: #f5f5f5;
+    }
+    .cards {
+      display: flex;
+      flex-direction: row;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      flex: 1;
+      min-width: 280px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .contact {
+      background-color: #333;
+      color: white;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 60px;
+    }
+    .contact-text {
+      max-width: 50%;
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 45%;
+    }
+    .contact input,
+    .contact textarea {
+      padding: 15px;
+      font-size: 1em;
+      border-radius: 5px;
+      border: none;
+    }
+    .contact button {
+      padding: 15px;
+      font-size: 1em;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div><strong>Advanced Allestates LLC</strong></div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Who We Are</a></li>
+      <li><a href="#services">Our Services</a></li>
+      <li><a href="#advantages">Why Choose Us</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <h1>Advanced Allestates LLC</h1>
+    <p>Your trusted partner in business support and real estate consulting. We empower entrepreneurs, investors, and property owners to make smarter decisions and scale with confidence.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2 class="section-title">Who We Are</h2>
+    <img src="https://plus.unsplash.com/premium_photo-1661288510743-4009ecf1dfe5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fEJ1c2luZXNzJTIwU3VwcG9ydCUyMFNlcnZpY2VzJTJDJTIwUmVhbCUyMEVzdGF0ZSUyMENvbnN1bHRpbmd8ZW58MHx8MHx8fDA%3D" alt="About us image"/>
+    <p>Advanced Allestates LLC is a California-based firm specializing in strategic business support and real estate consulting. Our mission is to help small to mid-size businesses streamline operations, expand intelligently, and navigate the real estate landscape with clarity. With years of hands-on experience, we bring both insight and execution to every client we serve.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <h2 class="section-title">What We Offer</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Business Support Services</h3>
+        <p>From process optimization to administrative setup, we offer tailored business solutions that remove bottlenecks and boost operational efficiency.</p>
+      </div>
+      <div class="card">
+        <h3>Real Estate Consulting</h3>
+        <p>We assist with acquisition, investment strategy, zoning review, and property analysis for commercial and residential projects.</p>
+      </div>
+      <div class="card">
+        <h3>Market Entry Strategy</h3>
+        <p>Whether you're entering a new market or launching a new service, we build actionable strategies grounded in research and local dynamics.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANTAGES -->
+  <section class="advantages" id="advantages">
+    <h2 class="section-title">Why Choose Us</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Real-World Expertise</h3>
+        <p>We don’t just advise — we execute. Our team has successfully launched and supported dozens of projects across various industries.</p>
+      </div>
+      <div class="card">
+        <h3>Client-Centric Approach</h3>
+        <p>We listen first, then act. Every solution is customized to meet your specific needs and long-term goals.</p>
+      </div>
+      <div class="card">
+        <h3>Local & Legal Knowledge</h3>
+        <p>From permits to property laws, we understand the California real estate landscape and business regulations inside out.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <h2 class="section-title">How It Works</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Step 1: Discovery Call</h3>
+        <p>We start by understanding your current challenges, goals, and vision through a free consultation.</p>
+      </div>
+      <div class="card">
+        <h3>Step 2: Custom Strategy</h3>
+        <p>Based on your input, we design a roadmap — whether it's for business growth or a property decision.</p>
+      </div>
+      <div class="card">
+        <h3>Step 3: Execution & Support</h3>
+        <p>We roll up our sleeves and get to work, supporting you through implementation and ongoing optimization.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-text">
+      <h2>Get In Touch</h2>
+      <p>We're here to support your business journey and real estate ventures. Let's talk about how we can make your vision a reality.</p>
+      <p>Email us at: <strong>hello@advancedallestates.agency</strong></p>
+      <p>Address: 819 Woodland Ave, Exeter, CA 93221, United States</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Your Full Name" required/>
+      <input type="email" placeholder="Your Email Address" required/>
+      <textarea rows="4" placeholder="Tell us how we can help..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+</body>
+</html>
